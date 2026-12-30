@@ -1,3 +1,7 @@
+# Core Audit Logic (Read-Only Excerpt)
+
+Selected DuckDB SQL excerpt illustrating duplicate suppression and order-level contribution reconciliation. Upstream ingestion, key normalization, period-cutoff rules, and threshold parameters are maintained outside this repository.
+
 WITH deduped_invoices AS (
     SELECT
         invoice_id,
