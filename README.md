@@ -35,4 +35,10 @@ Commercial and operations teams can pause discount renewals on any account gener
 
 - README.md — case overview, synthetic before/after evidence, and business decision enabled.
 - audit-rules.md — read-only validation matrix (R-01 to R-05).
+- logic-preview.sql — selected non-runnable DuckDB SQL excerpt.
+
+## 5. Repository Contents
+
+- README.md — case overview, synthetic before/after evidence, and business decision enabled.
+- audit-rules.md — read-only validation matrix (R-01 to R-05).
 - logic-preview.md — selected non-runnable DuckDB SQL excerpt.
